@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>
+Pronósticos Históricos
+</title>
+</head>
+
+<body>
+
+<h1>
+Pronósticos Históricos
+</h1>
+
+<table border="1">
+
+<tr>
+
+<th>ID</th>
+
+<th>Usuario</th>
+
+<th>Partido</th>
+
+<th>Local</th>
+
+<th>Visitante</th>
+
+</tr>
+
+{% for p in pronosticos %}
+
+<tr>
+
+<td>{{ p.id }}</td>
+
+<td>{{ p.usuario_id }}</td>
+
+<td>{{ p.partido_id }}</td>
+
+<td>{{ p.goles_local }}</td>
+
+<td>{{ p.goles_visitante }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+
+</html>

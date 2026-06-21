@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Ranking en Vivo</title>
+
+</head>
+
+<body>
+
+<h1>
+🏆 Ranking en Vivo
+</h1>
+
+{% for usuario in ranking %}
+
+<div>
+
+<h2>
+
+#{{ usuario.posicion }}
+
+{{ usuario.nombre }}
+
+</h2>
+
+<p>
+
+{{ usuario.puntos }} puntos
+
+</p>
+
+<hr>
+
+</div>
+
+{% endfor %}
+
+</body>
+
+</html>

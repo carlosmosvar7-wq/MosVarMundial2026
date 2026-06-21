@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Crear Evento</title>
+</head>
+
+<body>
+
+<h1>
+Registrar Evento
+</h1>
+
+<form method="POST">
+
+    <p>Minuto</p>
+
+    <input
+    type="number"
+    name="minuto"
+    required>
+
+    <p>Tipo</p>
+
+    <select name="tipo">
+
+        <option>
+        ⚽ Gol
+        </option>
+
+        <option>
+        🟨 Amarilla
+        </option>
+
+        <option>
+        🟥 Roja
+        </option>
+
+        <option>
+        📺 VAR
+        </option>
+
+        <option>
+        🎯 Penal
+        </option>
+
+    </select>
+
+    <p>Descripción</p>
+
+    <input
+    type="text"
+    name="descripcion"
+    required>
+
+    <br><br>
+
+    <button type="submit">
+
+        Guardar Evento
+
+    </button>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Crear Sala</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏆 Crear Sala MosVar</h1>
+
+<form method="POST">
+
+<label>Nombre de la Sala</label>
+
+<input
+type="text"
+name="nombre"
+required>
+
+<label>Descripción</label>
+
+<input
+type="text"
+name="descripcion"
+required>
+
+<button type="submit">
+
+Crear Sala
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

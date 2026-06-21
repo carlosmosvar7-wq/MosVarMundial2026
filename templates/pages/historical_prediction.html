@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Recuperación Histórica
+</title>
+
+</head>
+
+<body>
+
+<h1>
+Recuperación Histórica
+</h1>
+
+<p>
+
+⚠️ Solo disponible para Super Admin.
+
+Permite recuperar pronósticos
+de fechas ya disputadas.
+
+</p>
+
+<hr>
+
+<form method="POST">
+
+<label>
+
+Usuario
+
+</label>
+
+<select name="usuario_id">
+
+{% for usuario in usuarios %}
+
+<option
+value="{{ usuario.id }}"
+>
+
+{{ usuario.nombre }}
+
+</option>
+
+{% endfor %}
+
+</select>
+
+<br><br>
+
+<label>
+
+Partido
+
+</label>
+
+<select name="partido_id">
+
+{% for partido in partidos %}
+
+<option
+value="{{ partido.id }}"
+>
+
+{{ partido.equipo_local }}
+
+vs
+
+{{ partido.equipo_visitante }}
+
+</option>
+
+{% endfor %}
+
+</select>
+
+<br><br>
+
+<label>
+
+Goles Local
+
+</label>
+
+<input
+type="number"
+name="goles_local"
+required
+>
+
+<br><br>
+
+<label>
+
+Goles Visitante
+
+</label>
+
+<input
+type="number"
+name="goles_visitante"
+required
+>
+
+<br><br>
+
+<button type="submit">
+
+Guardar Pronóstico
+
+<hr>
+
+<h3>
+Modo Recuperación Mundial
+</h3>
+
+<p>
+
+Usar únicamente para
+recuperar fechas ya jugadas.
+
+Después se deshabilitará.
+
+</p>
+
+
+</button>
+
+</form>
+
+</body>
+
+</html>

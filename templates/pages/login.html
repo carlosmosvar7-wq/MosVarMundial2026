@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Login MosVar</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚽ Iniciar Sesión</h1>
+
+<form method="POST">
+
+<label>Correo</label>
+
+<input
+type="email"
+name="correo"
+required>
+
+<label>Contraseña</label>
+
+<input
+type="password"
+name="password"
+required>
+
+<button type="submit">
+
+Ingresar
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

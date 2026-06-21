@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Ranking MosVar</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🏆 Ranking General</h1>
+
+    {% if lider %}
+
+<div class="leader-card">
+
+<h2>
+🥇 Líder Actual
+</h2>
+
+<p>
+
+{{ lider.nombre }}
+
+</p>
+
+<p>
+
+{{ lider.puntos }}
+
+puntos
+
+</p>
+
+</div>
+
+{% endif %}
+
+    <p>
+
+Líder actual:
+
+{% if ranking %}
+
+🥇 {{ ranking[0].nombre }}
+
+con
+
+{{ ranking[0].puntos }}
+
+puntos
+
+{% endif %}
+
+</p>
+
+    <table>
+
+        <tr>
+            <th>Posición</th>
+            <th>Jugador</th>
+            <th>Puntos</th>
+        </tr>
+
+        {% for jugador in ranking %}
+
+        <tr>
+
+            <td>
+
+{% if loop.index == 1 %}
+
+🥇
+
+{% elif loop.index == 2 %}
+
+🥈
+
+{% elif loop.index == 3 %}
+
+🥉
+
+{% else %}
+
+{{ loop.index }}
+
+{% endif %}
+
+</td>
+
+            <td>{{ jugador.nombre }}</td>
+
+            <td>{{ jugador.puntos }}</td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+</div>
+
+</body>
+
+</html>

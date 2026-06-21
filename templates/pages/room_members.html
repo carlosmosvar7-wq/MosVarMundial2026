@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Miembros de la Sala</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>👥 Miembros de la Sala</h1>
+
+        {% for miembro in miembros %}
+
+        <div class="card">
+
+            <h3>{{ miembro.nombre }}</h3>
+
+            <p>{{ miembro.correo }}</p>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</body>
+
+</html>

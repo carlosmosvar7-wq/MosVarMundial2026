@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Partidos Mundial 2026</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚽ Partidos Mundial 2026</h1>
+
+{% for partido in partidos %}
+
+<div class="partido-card">
+
+<h2>
+
+{{ partido.bandera_local }}
+
+{{ partido.equipo_local }}
+
+vs
+
+{{ partido.equipo_visitante }}
+
+{{ partido.bandera_visitante }}
+
+</h2>
+
+<p>
+📅 Fecha:
+{{ partido.fecha }}
+</p>
+
+<p>
+🕒 Hora:
+{{ partido.hora }}
+</p>
+
+<p>
+
+⏳
+
+{{ partido.contador }}
+
+</p>
+
+<p>
+
+Estado:
+
+{{ partido.estado_visual }}
+
+</p>
+
+
+{% if partido.estado == "en_vivo" %}
+
+<p>
+⚽ Partido en vivo
+</p>
+
+{% endif %}
+
+{% if partido.estado == "finalizado" %}
+
+<p>
+🏁 Partido finalizado
+</p>
+
+<p>
+⚽ Resultado:
+{{ partido.marcador_local }}
+-
+{{ partido.marcador_visitante }}
+</p>
+
+{% endif %}
+
+{% if partido.estado_visual == "🟢 Pronósticos Abiertos" %}
+
+    {% if partido.ya_pronosticado %}
+
+        <button disabled>
+        ✅ Pronóstico Registrado
+        </button>
+
+    {% else %}
+
+        <a href="/prediction/{{ partido.id }}">
+
+        <button>
+        Realizar Pronóstico
+        </button>
+
+        </a>
+
+    {% endif %}
+
+{% else %}
+
+    <button disabled>
+    🔒 Pronósticos Cerrados
+    </button>
+
+{% endif %}
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

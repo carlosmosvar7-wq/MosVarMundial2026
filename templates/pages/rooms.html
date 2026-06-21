@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Salas MosVar</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏆 Salas MosVar</h1>
+
+{% for sala in salas %}
+
+<div class="card">
+
+<h2>{{ sala.nombre }}</h2>
+
+<p>
+Código:
+<strong>{{ sala.codigo }}</strong>
+</p>
+
+<p>
+{{ sala.descripcion }}
+</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

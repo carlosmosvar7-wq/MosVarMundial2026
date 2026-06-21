@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Pronósticos</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Pronósticos del Partido</h1>
+
+{% for pronostico in pronosticos %}
+
+<div class="card">
+
+<p>
+
+Usuario:
+{{ pronostico.nombre }}
+
+</p>
+
+<p>
+
+Pronóstico:
+
+{{ pronostico.goles_local }}
+
+-
+
+{{ pronostico.goles_visitante }}
+
+</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

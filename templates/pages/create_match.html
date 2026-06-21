@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Crear Partido</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚽ Crear Partido</h1>
+
+<form method="POST">
+
+<label>Equipo Local</label>
+
+<input
+type="text"
+name="equipo_local"
+required>
+
+<label>Equipo Visitante</label>
+
+<input
+type="text"
+name="equipo_visitante"
+required>
+
+<label>Fecha</label>
+
+<input
+type="date"
+name="fecha"
+required>
+
+<label>Hora</label>
+
+<input
+type="time"
+name="hora"
+required>
+
+<button type="submit">
+
+Guardar Partido
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

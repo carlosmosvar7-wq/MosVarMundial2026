@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Mis Pronósticos
+</title>
+
+<link rel="stylesheet"
+href="{{ url_for(
+'static',
+filename='css/style.css'
+) }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+📋 Mis Pronósticos
+</h1>
+
+{% for p in pronosticos %}
+
+<div class="partido-card">
+
+<h2>
+
+{{ p.equipo_local }}
+
+vs
+
+{{ p.equipo_visitante }}
+
+</h2>
+
+<p>
+
+🎯 Mi Pronóstico:
+
+{{ p.goles_local }}
+
+-
+
+{{ p.goles_visitante }}
+
+</p>
+
+<p>
+
+⚽ Resultado:
+
+{{ p.marcador_local }}
+
+-
+
+{{ p.marcador_visitante }}
+
+</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

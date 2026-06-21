@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Pronóstico</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚽ Realizar Pronóstico</h1>
+
+<h2>
+
+{{ partido.equipo_local }}
+
+vs
+
+{{ partido.equipo_visitante }}
+
+</h2>
+
+<form method="POST">
+
+<label>
+
+Goles {{ partido.equipo_local }}
+
+</label>
+
+<input
+type="number"
+name="goles_local"
+required>
+
+<label>
+
+Goles {{ partido.equipo_visitante }}
+
+</label>
+
+<input
+type="number"
+name="goles_visitante"
+required>
+
+<button type="submit">
+
+Guardar Pronóstico
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

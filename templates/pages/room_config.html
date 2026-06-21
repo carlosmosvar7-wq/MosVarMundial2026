@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Configurar Sala</title>
+
+<link rel="stylesheet"
+href="{{ url_for(
+'static',
+filename='css/style.css'
+) }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+⚙️ Configuración Sala
+</h1>
+
+<form method="POST">
+
+<h2>
+Fase de Grupos
+</h2>
+
+<input
+type="number"
+name="grupos_exacto"
+placeholder="Puntos marcador exacto"
+required>
+
+<input
+type="number"
+name="grupos_ganador"
+placeholder="Puntos ganador"
+required>
+
+<input
+type="number"
+name="grupos_local"
+placeholder="Puntos goles local"
+required>
+
+<input
+type="number"
+name="grupos_visitante"
+placeholder="Puntos goles visitante"
+required>
+
+<input
+type="number"
+name="grupos_diferencia"
+placeholder="Puntos diferencia gol"
+required>
+
+<h2>
+Eliminatorias
+</h2>
+
+<input
+type="number"
+name="eliminatoria_exacto"
+placeholder="Puntos marcador exacto"
+required>
+
+<input
+type="number"
+name="eliminatoria_ganador"
+placeholder="Puntos ganador"
+required>
+
+<input
+type="number"
+name="eliminatoria_local"
+placeholder="Puntos goles local"
+required>
+
+<input
+type="number"
+name="eliminatoria_visitante"
+placeholder="Puntos goles visitante"
+required>
+
+<input
+type="number"
+name="eliminatoria_diferencia"
+placeholder="Puntos diferencia gol"
+required>
+
+<button type="submit">
+
+Guardar Configuración
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

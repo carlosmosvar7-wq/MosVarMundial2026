@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>MosVar Registro</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚽ MosVar Mundial 2026</h1>
+
+<form method="POST">
+
+<label>Nombre Completo</label>
+<input type="text" name="nombre">
+
+<label>Apodo</label>
+<input type="text" name="apodo">
+
+<label>Correo</label>
+<input type="email" name="correo">
+
+<label>Contraseña</label>
+<input type="password" name="password">
+
+<label>País</label>
+<input type="text" name="pais">
+
+<label>Ciudad</label>
+<input type="text" name="ciudad">
+
+<button type="submit">
+Registrarme
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
